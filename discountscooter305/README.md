@@ -30,3 +30,9 @@ y el texto del enlace de WhatsApp (`?text=...`) del mismo bloque.
 - Logo oficial (hoy se usa un monograma "DS" provisional).
 - Alcance de "envío incluido": ¿a todo EE.UU., a Cuba, o a ambos? El flyer dice "Precios en Cuba".
 - Fecha de fin de la promoción navideña.
+
+## Publicación automática
+`.github/workflows/discountscooter-pages.yml` publica esta carpeta en GitHub Pages cada vez que cambia en `main`.
+Para usar el dominio propio: en GitHub, Settings → Pages → Custom domain = `discountscooter305.com`, y en el
+registrador del dominio crea los registros A de GitHub Pages (185.199.108.153, 185.199.109.153, 185.199.110.153,
+185.199.111.153) y un CNAME `www` → `loudbrandco.github.io`.
